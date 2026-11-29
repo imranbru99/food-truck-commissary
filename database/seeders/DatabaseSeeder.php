@@ -250,5 +250,7 @@ Staff: kitchen and bay updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
